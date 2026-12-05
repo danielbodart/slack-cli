@@ -1,7 +1,7 @@
 {
-  "version": "4.14.0",
-  "rev": "1d0b858232a334f521036e1d06788ef91acddc19",
-  "hash": "sha256-4f+Q5YOQlXrdXfdPXyEngCpFOqIE+luXJdvSDe+82hk=",
-  "vendorHash": "sha256-tJdVdVfcK8f3SUV74t17xs6Gi39qbaj4rFTh8TXZrt4=",
+  "version": "4.15.0",
+  "rev": "bc505d5fa898c4a6dfe37c7efcf60ed024057a23",
+  "hash": "sha256-IcOBi5cbN7cZ3wZchzlRvvVdn8zU0Kmxft9T+yUbp50=",
+  "vendorHash": "sha256-QRMU/zJo17wND0m/DsojGtcw2T/LndCZrvCy0ZbFFlA=",
   "go": "1.27"
 }
